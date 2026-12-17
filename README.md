@@ -1,2 +1,2 @@
-# DSML-Internship-Project-2026
+# Supply Chain Predictor
 Repository for my assigned internship project
